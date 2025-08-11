@@ -1,6 +1,8 @@
-@import url('https://cdn-widgetsrepository.yotpo.com/web-fonts/css/nunito_sans/v1/nunito_sans_700.css');
-@import url('https://cdn-widgetsrepository.yotpo.com/web-fonts/css/nunito_sans/v1/nunito_sans_400.css');
+@import "tailwindcss";
 
+/*@import url('https://cdn-widgetsrepository.yotpo.com/web-fonts/css/nunito_sans/v1/nunito_sans_700.css');
+@import url('https://cdn-widgetsrepository.yotpo.com/web-fonts/css/nunito_sans/v1/nunito_sans_400.css');
+*/
 /* yotpo */
 .yotpo-reviews-carousel-header {
     margin-top: 0px !important;
@@ -17,8 +19,13 @@
     font-family:var(--secondary-font-family);
     font-weight:var(--secondary-font-weight);font-style:var(--secondary-font-style)}.yotpo-reviews-tab-layout--rtl{direction:rtl}.yotpo-reviews-tab-layout .yotpo-base-layout{margin:0 auto;width:100%;display:flex}.yotpo-reviews-tab-layout-preview{height:800px}.yotpo-reviews-tab-layout-preview .yotpo-reviews-tab-layout-mobile-prev{width:218px;margin:auto;font-family:Nunito Sans;font-size:28px;font-weight:400;line-height:44px}
 
-    /* /yotpo */
-body{
+/* /yotpo */
+
+body {
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+}
+
+.eyebrow-font{
     font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
 }
 
@@ -28,10 +35,10 @@ h1, h2, h3, h4, h5, h6, p, span, i, b, u, ol, ul, li {
 }
 
 .pulse {
-    font-family: sans-serif !important;
-    animation-duration: 1.5s;
-    animation-iteration-count: infinite;
-    animation-name: pulse;
+  font-family: sans-serif !important;
+  animation-duration: 1.5s;
+  animation-iteration-count: infinite;
+  animation-name: pulse;
 }
 
 .bi{
@@ -45,28 +52,20 @@ h1, h2, h3, h4, h5, h6, p, span, i, b, u, ol, ul, li {
     padding-left: 1.5rem; /* space for the bullet */
 }
 .green-check-bullet::before {
-    content: "";
-    position: absolute;
-    top: 4px;
-    left: 0;
-    width: 30px;
-    height: 30px;
-    background-image: url('/green-check.webp');
-    background-size: contain;
-    background-repeat: no-repeat;
-  }
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 30px;
+  height: 30px;
+  background-image: url('/green-check.webp');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
 
-/* .green-check-bullet {
-    list-style: none;
-    padding-left: 1.5rem;
-    background-image: url('/green-check.webp');
-    background-repeat: no-repeat;
-    background-position: 0 0.4rem;
-    background-size: 28px;
-} */
 
 li.green-check-bullet::marker{
-    padding-right:100px;
+  padding-right:100px;
 }
 
 @keyframes pulse{ 
